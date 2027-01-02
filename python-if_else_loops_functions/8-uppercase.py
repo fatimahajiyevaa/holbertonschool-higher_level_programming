@@ -2,5 +2,8 @@
 
 def uppercase(str):
     for c in str:
-        print("{:c}".format(ord(c) - 32 if 97 <= ord(c) <= 122 else ord(c)), end="")
+        if 97 <= ord(c) <= 122:
+            print("{:c}".format(ord(c) - 32), end="")
+        else:
+            print("{:c}".format(ord(c)), end="")
     print()
